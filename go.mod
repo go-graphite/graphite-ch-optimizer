@@ -1,8 +1,6 @@
 module github.com/go-graphite/graphite-ch-optimizer
 
-go 1.22.0
-
-toolchain go1.23.3
+go 1.25.0
 
 require (
 	github.com/ClickHouse/clickhouse-go v1.5.4
@@ -27,7 +25,7 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/exp v0.0.0-20241108190413-2d47ceb2692f // indirect
 	golang.org/x/sys v0.27.0 // indirect
-	golang.org/x/text v0.20.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
